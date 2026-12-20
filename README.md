@@ -35,12 +35,10 @@ A simple and interactive stock tracking web application built with HTML, CSS, an
 
 ## Author 🙋‍♀️ - Manaswini Sasmal 
 
-## 📬 Contact
 
 📧 LinkedIn -- https://www.linkedin.com/in/manaswini-sasmal-b77a21162/
 
 🌐 Portfolio -- https://manaswini-portfolio.vercel.app/
 
-##Auther - Manaswini Sasmal
 
 
