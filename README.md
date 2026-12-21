@@ -35,6 +35,7 @@ A simple and interactive stock tracking web application built with HTML, CSS, an
 
 ## Author 🙋‍♀️ - Manaswini Sasmal 
 
+📲 - 6370094643
 
 📧 LinkedIn -- https://www.linkedin.com/in/manaswini-sasmal-b77a21162/
 
