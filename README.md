@@ -37,6 +37,8 @@ A simple and interactive stock tracking web application built with HTML, CSS, an
 
 📲 - 6370094643
 
+👩‍💻 Frontend Developer | React Enthusiast
+
 📧 LinkedIn -- https://www.linkedin.com/in/manaswini-sasmal-b77a21162/
 
 🌐 Portfolio -- https://manaswini-portfolio.vercel.app/
