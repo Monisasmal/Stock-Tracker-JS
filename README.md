@@ -44,4 +44,6 @@ A simple and interactive stock tracking web application built with HTML, CSS, an
 🌐 Portfolio -- https://manaswini-portfolio.vercel.app/
 
 
+📧 manaswinisasmal5597@gmail.com
+
 
